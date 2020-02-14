@@ -22,3 +22,7 @@ On a ensuite la variable <code>clients</code> qui si elle est défini en <code>"
 
 ## Les Docker:
 Ce playbook permet aussi d'installer docker pour l'utiliser sous GNS3 pour ce faire il faut remplir la variable <code>docker</code> avec <code>"true"</code>
+
+## La commande:
+
+Dans le dossier sources une fois le playbook et le fichier hosts modifier selon vos paramètres. Dans un terminal taper <code> ansible-playbook -i hosts playbook.yml --extra-vars "ansible_sudo_pass=linux" -v </code>  bien-sûr modifier la variable <code>ansible_sudo_pass</code> avec le mot de passe sudo de vos machines.
