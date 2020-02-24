@@ -25,22 +25,13 @@ Dans le cadre du parcours AIC (Administrateur Infrastructure et Cloud) organisé
 
 
 
-### TODO:
 
-
-- [x] Rédaction playbook général
-- [x] Rédaction Roles individuel
-- [ ] Debug docker support
-- [ ] Rédaction Modules Python/GNS3
-- [ ] Rédaction du playbook client
 
 
 
 ### Technologie utilisé:
 
-
 - GNS3
-- [GNS3FY](https://github.com/dolew/gns3_py)
 - Ansible
 - Python 3
 - Ubuntu 18.04LTS Server
