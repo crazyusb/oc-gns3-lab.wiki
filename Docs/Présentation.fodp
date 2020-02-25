@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:config="urn:oasis:names:tc:opendocument:xmlns:config:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:smil="urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:rpt="http://openoffice.org/2005/report" xmlns:of="urn:oasis:names:tc:opendocument:xmlns:of:1.2" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:officeooo="http://openoffice.org/2009/office" xmlns:tableooo="http://openoffice.org/2009/table" xmlns:drawooo="http://openoffice.org/2010/draw" xmlns:calcext="urn:org:documentfoundation:names:experimental:calc:xmlns:calcext:1.0" xmlns:loext="urn:org:documentfoundation:names:experimental:office:xmlns:loext:1.0" xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0" xmlns:formx="urn:openoffice:names:experimental:ooxml-odf-interop:xmlns:form:1.0" xmlns:css3t="http://www.w3.org/TR/css3-text/" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.presentation">
- <office:meta><meta:creation-date>2020-02-14T15:37:53.358370420</meta:creation-date><meta:editing-duration>PT1H15M58S</meta:editing-duration><meta:editing-cycles>64</meta:editing-cycles><meta:generator>LibreOffice/6.1.6.3$Linux_X86_64 LibreOffice_project/10$Build-3</meta:generator><dc:title>Impress</dc:title><dc:date>2020-02-24T18:11:08.142226500</dc:date><meta:document-statistic meta:object-count="62"/></office:meta>
+ <office:meta><meta:creation-date>2020-02-14T15:37:53.358370420</meta:creation-date><meta:editing-duration>PT1H32M13S</meta:editing-duration><meta:editing-cycles>82</meta:editing-cycles><meta:generator>LibreOffice/6.1.6.3$Linux_X86_64 LibreOffice_project/10$Build-3</meta:generator><dc:title>Impress</dc:title><dc:date>2020-02-25T22:03:06.798500806</dc:date><meta:document-statistic meta:object-count="66"/></office:meta>
  <office:settings>
   <config:config-item-set config:name="ooo:view-settings">
    <config:config-item config:name="VisibleAreaTop" config:type="int">-324</config:config-item>
@@ -29,7 +29,7 @@
      <config:config-item config:name="NoColors" config:type="boolean">true</config:config-item>
      <config:config-item config:name="RulerIsVisible" config:type="boolean">false</config:config-item>
      <config:config-item config:name="PageKind" config:type="short">0</config:config-item>
-     <config:config-item config:name="SelectedPage" config:type="short">6</config:config-item>
+     <config:config-item config:name="SelectedPage" config:type="short">7</config:config-item>
      <config:config-item config:name="IsLayerMode" config:type="boolean">false</config:config-item>
      <config:config-item config:name="IsDoubleClickTextEdit" config:type="boolean">true</config:config-item>
      <config:config-item config:name="IsClickChangeRotation" config:type="boolean">true</config:config-item>
@@ -96,7 +96,7 @@
    <config:config-item config:name="PrinterIndependentLayout" config:type="string">low-resolution</config:config-item>
    <config:config-item config:name="PrinterName" config:type="string">HL-2250DN-series</config:config-item>
    <config:config-item config:name="PrinterPaperFromSetup" config:type="boolean">false</config:config-item>
-   <config:config-item config:name="PrinterSetup" config:type="base64Binary">swH+/0hMLTIyNTBETi1zZXJpZXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ1VQUzpITC0yMjUwRE4tc2VyaWVzAAAAAAAAAAAAAAAWAAMA1AAAAAAAAAAEAAhSAAAEdAAASm9iRGF0YSAxCnByaW50ZXI9SEwtMjI1MEROLXNlcmllcwpvcmllbnRhdGlvbj1Qb3J0cmFpdApjb3BpZXM9MQpjb2xsYXRlPWZhbHNlCm1hcmdpbmRhanVzdG1lbnQ9MCwwLDAsMApjb2xvcmRlcHRoPTI0CnBzbGV2ZWw9MApwZGZkZXZpY2U9MQpjb2xvcmRldmljZT0wClBQRENvbnRleERhdGEKRHVwbGV4Ok5vbmUAUGFnZVNpemU6QTQASW5wdXRTbG90OlN0YW5kYXJkAAASAENPTVBBVF9EVVBMRVhfTU9ERQ8ARHVwbGV4TW9kZTo6T2Zm</config:config-item>
+   <config:config-item config:name="PrinterSetup" config:type="base64Binary">swH+/0hMLTIyNTBETi1zZXJpZXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ1VQUzpITC0yMjUwRE4tc2VyaWVzAAAAAAAAAAAAAAAWAAMA1AAAAAAAAAAEAAhSAAAEdAAASm9iRGF0YSAxCnByaW50ZXI9SEwtMjI1MEROLXNlcmllcwpvcmllbnRhdGlvbj1Qb3J0cmFpdApjb3BpZXM9MQpjb2xsYXRlPWZhbHNlCm1hcmdpbmRhanVzdG1lbnQ9MCwwLDAsMApjb2xvcmRlcHRoPTI0CnBzbGV2ZWw9MApwZGZkZXZpY2U9MQpjb2xvcmRldmljZT0wClBQRENvbnRleERhdGEKRHVwbGV4Ok5vbmUASW5wdXRTbG90OlN0YW5kYXJkAFBhZ2VTaXplOkE0AAASAENPTVBBVF9EVVBMRVhfTU9ERQ8ARHVwbGV4TW9kZTo6T2Zm</config:config-item>
    <config:config-item config:name="SaveVersionOnClose" config:type="boolean">false</config:config-item>
    <config:config-item config:name="SlidesPerHandout" config:type="short">6</config:config-item>
    <config:config-item config:name="UpdateFromTemplate" config:type="boolean">true</config:config-item>
@@ -701,6 +701,9 @@
   <style:style style:name="dp3" style:family="drawing-page">
    <style:drawing-page-properties presentation:background-visible="true" presentation:background-objects-visible="true" presentation:display-footer="true" presentation:display-page-number="true" presentation:display-date-time="true"/>
   </style:style>
+  <style:style style:name="dp4" style:family="drawing-page">
+   <style:drawing-page-properties presentation:background-visible="true" presentation:background-objects-visible="true" presentation:display-footer="true" presentation:display-page-number="false" presentation:display-date-time="true"/>
+  </style:style>
   <style:style style:name="gr1" style:family="graphic" style:parent-style-name="standard">
    <style:graphic-properties draw:stroke="none" draw:fill="none" draw:fill-color="#ffffff" draw:auto-grow-height="false" fo:min-height="1.485cm"/>
   </style:style>
@@ -789,6 +792,10 @@
   </style:style>
   <style:style style:name="P8" style:family="paragraph">
    <loext:graphic-properties draw:fill-color="#ffffff"/>
+  </style:style>
+  <style:style style:name="P9" style:family="paragraph">
+   <loext:graphic-properties draw:fill-color="#ffffff"/>
+   <style:text-properties fo:font-size="20pt"/>
   </style:style>
   <style:style style:name="T1" style:family="text">
    <style:text-properties fo:font-size="14pt"/>
@@ -1020,7 +1027,7 @@
    </draw:frame>
    <draw:frame presentation:style-name="pr1" draw:text-style-name="P4" draw:layer="backgroundobjects" svg:width="6.523cm" svg:height="1.448cm" svg:x="20.076cm" svg:y="19.129cm" presentation:class="page-number">
     <draw:text-box>
-     <text:p text:style-name="P3"><text:span text:style-name="T2"><text:page-number>&lt;numéro&gt;</text:page-number></text:span><text:span text:style-name="T2"><text:s/>/ </text:span><text:span text:style-name="T2"><text:page-count>7</text:page-count></text:span></text:p>
+     <text:p text:style-name="P3"><text:span text:style-name="T2"><text:page-number>&lt;numéro&gt;</text:page-number></text:span><text:span text:style-name="T2"><text:s/>/ </text:span><text:span text:style-name="T2"><text:page-count>8</text:page-count></text:span></text:p>
     </draw:text-box>
    </draw:frame>
    <draw:custom-shape presentation:style-name="pr2" draw:text-style-name="P7" draw:layer="backgroundobjects" svg:width="1.4cm" svg:height="3cm" svg:x="0cm" svg:y="12cm">
@@ -1074,7 +1081,7 @@
    </draw:frame>
    <draw:frame presentation:style-name="pr5" draw:text-style-name="P4" draw:layer="backgroundobjects" svg:width="6.523cm" svg:height="1.448cm" svg:x="20.076cm" svg:y="19.13cm" presentation:class="page-number">
     <draw:text-box>
-     <text:p text:style-name="P3"><text:span text:style-name="T2"><text:page-number>&lt;numéro&gt;</text:page-number></text:span><text:span text:style-name="T2"><text:s/>/ </text:span><text:span text:style-name="T2"><text:page-count>7</text:page-count></text:span></text:p>
+     <text:p text:style-name="P3"><text:span text:style-name="T2"><text:page-number>&lt;numéro&gt;</text:page-number></text:span><text:span text:style-name="T2"><text:s/>/ </text:span><text:span text:style-name="T2"><text:page-count>8</text:page-count></text:span></text:p>
     </draw:text-box>
    </draw:frame>
    <draw:custom-shape presentation:style-name="pr6" draw:text-style-name="P7" draw:layer="backgroundobjects" svg:width="1.4cm" svg:height="3cm" svg:x="0cm" svg:y="0.8cm">
@@ -1153,9 +1160,10 @@
        </text:list-item>
        <text:list-item>
         <text:p>Un playbook pour installer GNS3 Gui sur :</text:p>
-        <text:p>- Ubuntu 18.0</text:p>
-        <text:p>- Centos 7.5</text:p>
+        <text:p>- Ubuntu 18.04</text:p>
+        <text:p>- Centos 7.7</text:p>
         <text:p>- Centos 8</text:p>
+        <text:p>- Fedora 31</text:p>
        </text:list-item>
       </text:list>
      </draw:text-box>
@@ -1171,7 +1179,7 @@
     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
     <draw:frame presentation:style-name="pr15" draw:layer="layout" svg:width="24.599cm" svg:height="3.507cm" svg:x="2cm" svg:y="0.836cm" presentation:class="title" presentation:user-transformed="true">
      <draw:text-box>
-      <text:p>Les modules :</text:p>
+      <text:p>Les modules python :</text:p>
      </draw:text-box>
     </draw:frame>
     <draw:frame presentation:style-name="pr13" draw:layer="layout" svg:width="24cm" svg:height="12.18cm" svg:x="2cm" svg:y="6cm" presentation:class="outline">
@@ -1187,7 +1195,6 @@
      </draw:text-box>
     </draw:frame>
     <presentation:notes draw:style-name="dp2">
-     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
      <draw:page-thumbnail draw:style-name="gr3" draw:layer="layout" svg:width="14.848cm" svg:height="11.136cm" svg:x="3.075cm" svg:y="2.257cm" draw:page-number="3" presentation:class="page"/>
      <draw:frame presentation:style-name="pr16" draw:text-style-name="P8" draw:layer="layout" svg:width="16.799cm" svg:height="13.364cm" svg:x="2.1cm" svg:y="14.107cm" presentation:class="notes" presentation:placeholder="true">
       <draw:text-box/>
@@ -1237,10 +1244,10 @@
         <text:p>Installe ensuite les dépendances nécessaire pour GNS3</text:p>
        </text:list-item>
        <text:list-item>
-        <text:p>Selon les systèmes compile les outils qui compose GNS3</text:p>
+        <text:p>Selon les systèmes compile les outils qui compose GNS3 (Ubridge, Dynamips, VPCS)</text:p>
        </text:list-item>
        <text:list-item>
-        <text:p>Créer d’un utilisateur, et mise en place d’un services systemd pour GNS3</text:p>
+        <text:p>Créer d’un utilisateur gns3, et mise en place d’un services systemd pour GNS3</text:p>
        </text:list-item>
       </text:list>
      </draw:text-box>
@@ -1256,24 +1263,28 @@
     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
     <draw:frame presentation:style-name="pr15" draw:layer="layout" svg:width="24.599cm" svg:height="3.507cm" svg:x="2cm" svg:y="0.836cm" presentation:class="title" presentation:user-transformed="true">
      <draw:text-box>
-      <text:p>Module GNS3</text:p>
+      <text:p>Module Cmake :</text:p>
      </draw:text-box>
     </draw:frame>
-    <draw:frame presentation:style-name="pr13" draw:layer="layout" svg:width="24cm" svg:height="12.18cm" svg:x="2cm" svg:y="6cm" presentation:class="outline">
+    <draw:frame presentation:style-name="pr13" draw:layer="layout" svg:width="24cm" svg:height="12.18cm" svg:x="2.1cm" svg:y="6cm" presentation:class="outline" presentation:user-transformed="true">
      <draw:text-box>
       <text:list text:style-name="L4">
        <text:list-item>
-        <text:p>Le module GNS3 interroge l’API Rest du serveur GNS3 pour récupérer la version</text:p>
+        <text:p>Pour installer un serveur GNS3 sous centos, nous avons besoin de Dynamips or il n’est pas disponible en rpm, nous devons donc le compiler</text:p>
        </text:list-item>
        <text:list-item>
-        <text:p>Cela nous permet aussi de confirmer que le serveur est démarré</text:p>
+        <text:p>Pour ce faire nous avons besoin de CMAKE or il n’existe pas de module ansible natif pour l’exécuter</text:p>
+       </text:list-item>
+       <text:list-item>
+        <text:p>Ce module permet d’exécuter Cmake dans un playbook ansible</text:p>
        </text:list-item>
       </text:list>
      </draw:text-box>
     </draw:frame>
-    <presentation:notes draw:style-name="dp2">
+    <presentation:notes draw:style-name="dp4">
+     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
      <draw:page-thumbnail draw:style-name="gr3" draw:layer="layout" svg:width="14.848cm" svg:height="11.136cm" svg:x="3.075cm" svg:y="2.257cm" draw:page-number="6" presentation:class="page"/>
-     <draw:frame presentation:style-name="pr16" draw:text-style-name="P8" draw:layer="layout" svg:width="16.799cm" svg:height="13.364cm" svg:x="2.1cm" svg:y="14.107cm" presentation:class="notes" presentation:placeholder="true">
+     <draw:frame presentation:style-name="pr16" draw:text-style-name="P9" draw:layer="layout" svg:width="16.799cm" svg:height="13.364cm" svg:x="2.1cm" svg:y="14.107cm" presentation:class="notes" presentation:placeholder="true">
       <draw:text-box/>
      </draw:frame>
     </presentation:notes>
@@ -1282,24 +1293,42 @@
     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
     <draw:frame presentation:style-name="pr15" draw:layer="layout" svg:width="24.599cm" svg:height="3.507cm" svg:x="2cm" svg:y="0.836cm" presentation:class="title" presentation:user-transformed="true">
      <draw:text-box>
-      <text:p>Module Cmake :</text:p>
+      <text:p>Module GNS3</text:p>
      </draw:text-box>
     </draw:frame>
     <draw:frame presentation:style-name="pr13" draw:layer="layout" svg:width="24cm" svg:height="12.18cm" svg:x="2cm" svg:y="6cm" presentation:class="outline">
      <draw:text-box>
       <text:list text:style-name="L4">
        <text:list-item>
-        <text:p>Pour installer un serveur GNS3 sous centos 7, nous avons besoin de Dynamips or il n’est pas disponible en rpm, nous devons donc le compiler</text:p>
-        <text:p/>
+        <text:p>Le module GNS3 interroge l’API Rest du serveur GNS3 pour récupérer la version</text:p>
+        <text:p>{Screenshot}</text:p>
        </text:list-item>
        <text:list-item>
-        <text:p>Pour ce faire nous avons besoin de CMAKE</text:p>
+        <text:p>Cela nous permet aussi de confirmer que le serveur est démarré et fonctionnel</text:p>
        </text:list-item>
       </text:list>
      </draw:text-box>
     </draw:frame>
     <presentation:notes draw:style-name="dp2">
      <draw:page-thumbnail draw:style-name="gr3" draw:layer="layout" svg:width="14.848cm" svg:height="11.136cm" svg:x="3.075cm" svg:y="2.257cm" draw:page-number="7" presentation:class="page"/>
+     <draw:frame presentation:style-name="pr16" draw:text-style-name="P8" draw:layer="layout" svg:width="16.799cm" svg:height="13.364cm" svg:x="2.1cm" svg:y="14.107cm" presentation:class="notes" presentation:placeholder="true">
+      <draw:text-box/>
+     </draw:frame>
+    </presentation:notes>
+   </draw:page>
+   <draw:page draw:name="page8" draw:style-name="dp3" draw:master-page-name="Impress1" presentation:presentation-page-layout-name="AL2T1">
+    <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
+    <draw:frame presentation:style-name="pr15" draw:layer="layout" svg:width="24.599cm" svg:height="3.507cm" svg:x="2cm" svg:y="0.836cm" presentation:class="title" presentation:user-transformed="true">
+     <draw:text-box>
+      <text:p>Clients :</text:p>
+     </draw:text-box>
+    </draw:frame>
+    <draw:frame presentation:style-name="pr13" draw:layer="layout" svg:width="24cm" svg:height="12.18cm" svg:x="2cm" svg:y="6cm" presentation:class="outline" presentation:placeholder="true">
+     <draw:text-box/>
+    </draw:frame>
+    <presentation:notes draw:style-name="dp2">
+     <office:forms form:automatic-focus="false" form:apply-design-mode="false"/>
+     <draw:page-thumbnail draw:style-name="gr3" draw:layer="layout" svg:width="14.848cm" svg:height="11.136cm" svg:x="3.075cm" svg:y="2.257cm" draw:page-number="8" presentation:class="page"/>
      <draw:frame presentation:style-name="pr16" draw:text-style-name="P8" draw:layer="layout" svg:width="16.799cm" svg:height="13.364cm" svg:x="2.1cm" svg:y="14.107cm" presentation:class="notes" presentation:placeholder="true">
       <draw:text-box/>
      </draw:frame>
