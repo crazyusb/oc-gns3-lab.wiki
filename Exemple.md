@@ -26,3 +26,9 @@ fedora31.local.lan ansible_host=192.168.1.87 ansible_port=22 ansible_user=ben an
 
 ### Usage des playbooks:
 
+Sur chaque serveur je déploie ma clé ssh. Puis sur ma machine local, j'éxécute la commande suivante : <code> ansible-playbook -i hosts servers.yml --ask-become-pass </code>
+
+Une le playbook <code> servers.yml </code> ce résultat de vrai apparaitre :
+<img src="Img/GNS3-server-facts.png">
+
+Indicant la version de gns3 server.

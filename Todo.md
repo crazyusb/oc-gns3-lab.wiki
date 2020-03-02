@@ -10,3 +10,4 @@
 - [x] Module Python GNS3 Api
 - [x] Module Python CMake build
 - [ ] Solve conditionnal import_playbook
+- [ ] Add a way to import appilances
