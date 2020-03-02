@@ -1,8 +1,8 @@
 # Serveur:
 
 Le playbook <code>servers.yml</code> supporte actuellement:
-- [Ubuntu-18.04](../Ubuntu-18_04.md)
-- [Centos-7](../Centos-7.md)
+- [Ubuntu-18.04](../Ubuntu-18_04)
+- [Centos-7](../Centos-7)
 - [Centos-8](../Centos-8)
 
 Pour plus d'information, spécifique au système se référer au page cité plus haut.
