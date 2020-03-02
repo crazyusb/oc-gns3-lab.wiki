@@ -2,12 +2,12 @@
 
 
 Le playbook <code>clients.yml</code> supporte actuellement:
-- [Ubuntu-18.04](Ubuntu-18_04.md)
-- [Centos-7](Centos-7.md)
-- [Centos-8](Centos-8.md)
-- [Fedora-31](Fedora-31.md)
+- [Ubuntu-18.04](../Ubuntu-18_04)
+- [Centos-7](../Centos-7)
+- [Centos-8](../Centos-8)
+- [Fedora-31](../Fedora-31)
 
-Pour chaque système supporté, le playbook execute le role gns3-gui en l'adaptant selon les particuliarité du système, pour plus d'information référez vous au pages spécifique au système concerné.
+Pour chaque système supporté, le playbook exécute le role gns3-gui en l'adaptant selon les particularité du système, pour plus d'information référez vous au pages spécifique au système concerné.
 
 ## Option:
 
